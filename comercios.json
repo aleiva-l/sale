@@ -699,5 +699,27 @@
         "google_maps_url": "https://maps.app.goo.gl/Mq7pHR54K6GR7QdJ7"
       }
     ]
+  },
+  {
+    "nombre": "ProHygiene",
+    "rubro": "Servicios",
+    "oferta": "15% de descuento durante los primeros 3 meses en la contratación de nuestro servicio. Promoción exclusiva para comercios, emprendimientos y empresas. Beneficio no aplicable a clientes particulares o personas físicas",
+    "zona": "San Luis, Capital",
+    "telefono": "2664676329",
+    "imagen": "https://img.sanluissale.com.ar/comercios/2026/11/2de7fbd4-2861-467a-8744-6cff4ae29c08/01.jpg",
+    "imagenes": [
+      "https://img.sanluissale.com.ar/comercios/2026/11/2de7fbd4-2861-467a-8744-6cff4ae29c08/01.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/11/2de7fbd4-2861-467a-8744-6cff4ae29c08/02.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/11/2de7fbd4-2861-467a-8744-6cff4ae29c08/03.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/11/2de7fbd4-2861-467a-8744-6cff4ae29c08/04.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/11/2de7fbd4-2861-467a-8744-6cff4ae29c08/05.jpg"
+    ],
+    "sucursales": [
+      {
+        "nombre": "ProHygiene",
+        "direccion": "San Luis, Capital",
+        "google_maps_url": "https://maps.app.goo.gl/uvEvaNevM4zzCyte6"
+      }
+    ]
   }
 ]
