@@ -721,5 +721,24 @@
         "google_maps_url": "https://maps.app.goo.gl/uvEvaNevM4zzCyte6"
       }
     ]
+  },
+  {
+    "nombre": "Herman Axelrad",
+    "rubro": "Servicios",
+    "oferta": "Descuento del 50% en autos, 60% en hogar, y 75% en comercios",
+    "zona": "Av. Del Viento Chorrillero y esquina Concaran",
+    "telefono": "2616221333",
+    "imagen": "https://img.sanluissale.com.ar/comercios/2026/11/da5bb8cf-f992-4199-b5dc-ce02bb18f06b/01.jpg",
+    "imagenes": [
+      "https://img.sanluissale.com.ar/comercios/2026/11/da5bb8cf-f992-4199-b5dc-ce02bb18f06b/01.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/11/da5bb8cf-f992-4199-b5dc-ce02bb18f06b/02.jpg"
+    ],
+    "sucursales": [
+      {
+        "nombre": "Herman Axelrad",
+        "direccion": "Av. Del Viento Chorrillero y esquina Concaran",
+        "google_maps_url": "https://maps.google.com/maps/place//data=!4m2!3m1!1s0x95d43e03aeaa6335:0xaf84a8bb73fd82dc?entry=s&sa=X&ved=2ahUKEwiH7_n7kLCYAxU-qJUCHefkI8IQ4kB6BAgZEAA&hl=es"
+      }
+    ]
   }
 ]
