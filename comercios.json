@@ -744,5 +744,109 @@
         "longitud": -66.2421696
       }
     ]
+  },
+  {
+    "nombre": "TripleS",
+    "rubro": "Otros",
+    "oferta": "10% de descuento en fiambreria",
+    "zona": "Chubut 1211",
+    "telefono": "2664874020",
+    "imagen": "https://img.sanluissale.com.ar/comercios/2026/11/52aba4a1-05a4-47d2-a4e7-3cc2073885d6/01.jpg",
+    "imagenes": [
+      "https://img.sanluissale.com.ar/comercios/2026/11/52aba4a1-05a4-47d2-a4e7-3cc2073885d6/01.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/11/52aba4a1-05a4-47d2-a4e7-3cc2073885d6/02.jpg"
+    ],
+    "sucursales": [
+      {
+        "nombre": "TripleS",
+        "direccion": "Chubut 1211",
+        "google_maps_url": "https://maps.app.goo.gl/AmDAm7nemu7GQ9Mt9",
+        "latitud": -33.313646,
+        "longitud": -66.3371155
+      }
+    ]
+  },
+  {
+    "nombre": "Algo Grosso",
+    "rubro": "Juguetería",
+    "oferta": "15% off en transferencia en todos los productos",
+    "zona": "San Martin 493 (esq. Ayacucho)",
+    "telefono": "2664892347",
+    "imagen": "https://img.sanluissale.com.ar/comercios/2026/12/ee8897ec-ed36-408c-a250-7546be9859ba/01.jpg",
+    "imagenes": [
+      "https://img.sanluissale.com.ar/comercios/2026/12/ee8897ec-ed36-408c-a250-7546be9859ba/01.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/ee8897ec-ed36-408c-a250-7546be9859ba/02.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/ee8897ec-ed36-408c-a250-7546be9859ba/03.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/ee8897ec-ed36-408c-a250-7546be9859ba/04.jpg"
+    ],
+    "sucursales": [
+      {
+        "nombre": "San Martin",
+        "direccion": "San Martin 493 (esq. Ayacucho)",
+        "google_maps_url": "https://www.google.com/maps/search/algo+grosso/@-33.3059316,-66.3367298,16z?entry=s&sa=X&ved=1t%3A199789"
+      },
+      {
+        "nombre": "Colon",
+        "direccion": "Colon 618 (a metros de Belgrano)",
+        "google_maps_url": "https://www.google.com/maps/place/ALGO+GROSSO+JUGUETERIA+COLON+618/@-33.3033353,-66.3431745,1246m/data=!3m1!1e3!4m10!1m2!2m1!1salgo+grosso!3m6!1s0x95d439550fd8fe11:0xb7473370ea0f45e5!8m2!3d-33.3033353!4d-66.3341623!15sCgthbGdvIGdyb3Nzb1oNIgthbGdvIGdyb3Nzb5IBCXRveV9zdG9yZZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyMWtRbEpHYkVKYWEzQnpZMGhTUjFrelVuQlVWbkJSWkZoU1VrNVdSUkFC4AEA-gEECAAQQQ!16s%2Fg%2F11hbmmbnmf?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D",
+        "latitud": -33.3033353,
+        "longitud": -66.3341623
+      }
+    ]
+  },
+  {
+    "nombre": "Anacleta",
+    "rubro": "Indumentaria",
+    "oferta": "10% off en transferencia en temporada verano",
+    "zona": "San Martin 488",
+    "telefono": "2664401794",
+    "imagen": "https://img.sanluissale.com.ar/comercios/2026/12/9fe316ea-4b52-4969-a7a4-f24d85583968/01.jpg",
+    "imagenes": [
+      "https://img.sanluissale.com.ar/comercios/2026/12/9fe316ea-4b52-4969-a7a4-f24d85583968/01.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/9fe316ea-4b52-4969-a7a4-f24d85583968/02.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/9fe316ea-4b52-4969-a7a4-f24d85583968/03.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/9fe316ea-4b52-4969-a7a4-f24d85583968/04.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/9fe316ea-4b52-4969-a7a4-f24d85583968/05.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/9fe316ea-4b52-4969-a7a4-f24d85583968/06.jpg"
+    ],
+    "sucursales": [
+      {
+        "nombre": "San Luis",
+        "direccion": "San Martin 488",
+        "google_maps_url": "https://www.google.com/maps/place/Anacleta+-+Tienda+de+Marcas/@-33.3059897,-66.3389751,566m/data=!3m2!1e3!4b1!4m6!3m5!1s0x95d43bfe1fa9ffe3:0xf4907e9c4064415!8m2!3d-33.3059897!4d-66.3364002!16s%2Fg%2F11hbpj117r?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D",
+        "latitud": -33.3059897,
+        "longitud": -66.3364002
+      },
+      {
+        "nombre": "Villa Mercedes",
+        "direccion": "Junin 71",
+        "google_maps_url": "https://maps.app.goo.gl/oDwgRkTKkTUdYenz8"
+      }
+    ]
+  },
+  {
+    "nombre": "PILAR DE LA CRUZ",
+    "rubro": "Indumentaria",
+    "oferta": "15% off en toda la tienda",
+    "zona": "25 de mayo 260 Quines, San Luis",
+    "telefono": "2664635311",
+    "imagen": "https://img.sanluissale.com.ar/comercios/2026/12/c8d8d6c6-5b99-472c-bcb5-8e0f7b32c2ca/01.jpg",
+    "imagenes": [
+      "https://img.sanluissale.com.ar/comercios/2026/12/c8d8d6c6-5b99-472c-bcb5-8e0f7b32c2ca/01.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/c8d8d6c6-5b99-472c-bcb5-8e0f7b32c2ca/02.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/c8d8d6c6-5b99-472c-bcb5-8e0f7b32c2ca/03.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/c8d8d6c6-5b99-472c-bcb5-8e0f7b32c2ca/04.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/c8d8d6c6-5b99-472c-bcb5-8e0f7b32c2ca/05.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/c8d8d6c6-5b99-472c-bcb5-8e0f7b32c2ca/06.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/c8d8d6c6-5b99-472c-bcb5-8e0f7b32c2ca/07.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/c8d8d6c6-5b99-472c-bcb5-8e0f7b32c2ca/08.jpg"
+    ],
+    "sucursales": [
+      {
+        "nombre": "Pilar de la Cruz",
+        "direccion": "25 de mayo 260 Quines, San Luis",
+        "google_maps_url": "https://goo.gl/maps/So6GPBW4P7AsoaZ59?g_st=ac"
+      }
+    ]
   }
 ]
