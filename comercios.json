@@ -848,5 +848,65 @@
         "google_maps_url": "https://goo.gl/maps/So6GPBW4P7AsoaZ59?g_st=ac"
       }
     ]
+  },
+  {
+    "nombre": "Js alarmas",
+    "rubro": "Otros",
+    "oferta": "10% por el mes de diciembre y enero",
+    "zona": "Colon 1044",
+    "telefono": "2664715650",
+    "imagen": "https://img.sanluissale.com.ar/comercios/2026/12/8b068f13-6fbb-4f52-ae56-88cfe84b10af/01.jpg",
+    "imagenes": [
+      "https://img.sanluissale.com.ar/comercios/2026/12/8b068f13-6fbb-4f52-ae56-88cfe84b10af/01.jpg"
+    ],
+    "sucursales": [
+      {
+        "nombre": "Js alarmas",
+        "direccion": "Colon 1044",
+        "google_maps_url": "https://maps.app.goo.gl/VrHLoiVGDCaS1v4f7"
+      }
+    ]
+  },
+  {
+    "nombre": "Taverniti By Factory",
+    "rubro": "Indumentaria",
+    "oferta": "10% de descuento en todos sus productos",
+    "zona": "Pringles 848 San Luis",
+    "telefono": "2664200908",
+    "imagen": "https://img.sanluissale.com.ar/comercios/2026/12/5059bde1-f84e-445c-9e76-d3a8ca470831/01.jpg",
+    "imagenes": [
+      "https://img.sanluissale.com.ar/comercios/2026/12/5059bde1-f84e-445c-9e76-d3a8ca470831/01.jpg"
+    ],
+    "sucursales": [
+      {
+        "nombre": "1",
+        "direccion": "Pringles 848 San Luis",
+        "google_maps_url": "https://maps.app.goo.gl/VWsgMKWgGT97SjPS7?g_st=ic"
+      }
+    ]
+  },
+  {
+    "nombre": "Bella Mora",
+    "rubro": "Indumentaria",
+    "oferta": "30% off en articulos seleccionados 15% off en efectivo 10% off en transferencia 3 cuotas sin interes precio lista 5 cuotas con NaranjaX",
+    "zona": "Via Rivadavia 550",
+    "telefono": "2664405168",
+    "imagen": "https://img.sanluissale.com.ar/comercios/2026/12/91a779ca-f6b8-4ebb-9fda-6a4b43f28f09/01.jpg",
+    "imagenes": [
+      "https://img.sanluissale.com.ar/comercios/2026/12/91a779ca-f6b8-4ebb-9fda-6a4b43f28f09/01.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/91a779ca-f6b8-4ebb-9fda-6a4b43f28f09/02.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/91a779ca-f6b8-4ebb-9fda-6a4b43f28f09/03.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/91a779ca-f6b8-4ebb-9fda-6a4b43f28f09/04.jpg",
+      "https://img.sanluissale.com.ar/comercios/2026/12/91a779ca-f6b8-4ebb-9fda-6a4b43f28f09/05.jpg"
+    ],
+    "sucursales": [
+      {
+        "nombre": "Bella Mora",
+        "direccion": "Via Rivadavia 550",
+        "google_maps_url": "https://www.google.com/maps?q=-33.30479049682617,-66.33531951904297&z=17&hl=es",
+        "latitud": -33.30479049682617,
+        "longitud": -66.33531951904297
+      }
+    ]
   }
 ]
